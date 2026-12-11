@@ -1,4 +1,3 @@
-<!-- Draft for github.com/maxthomas95/maxthomas95 (README.md). Replaces the `showcase` repo. -->
 # Max Thomas
 
 **The infrastructure architect who runs AI agents on real systems.**
