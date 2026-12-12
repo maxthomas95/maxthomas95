@@ -4,7 +4,9 @@
 
 I build tools for managing coding agents and use them to run my homelab. I’m interested in which changes need my approval and how an agent can verify the result.
 
-[Project notes](https://max-thomas.com/blog/) · [About me](https://max-thomas.com/#about) · [LinkedIn](https://www.linkedin.com/in/max-thomas-9a1452b0/)
+[The deploy passed. The page didn’t change.](https://max-thomas.com/blog/the-deploy-passed.html) — How my agent caught a stale deployment by reading the public page.
+
+[All writing](https://max-thomas.com/blog/) · [About me](https://max-thomas.com/#about) · [LinkedIn](https://www.linkedin.com/in/max-thomas-9a1452b0/)
 
 ## Tools for running agents
 
